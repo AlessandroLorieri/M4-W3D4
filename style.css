@@ -1,0 +1,200 @@
+:root {
+    --primary-color: #6366f1;
+    --secondary-color: #8b5cf6;
+    --bg-color: #0f1117;
+    --card-bg: #1b1d26;
+    --text-color: #e2e8f0;
+    --muted-color: #9ca3af;
+    --border-color: #2a2d3a;
+    --glow: rgba(99, 102, 241, 0.25);
+}
+
+
+body {
+    background: radial-gradient(circle at 20% 20%, #10121a 0%, #08090f 100%);
+    color: var(--text-color);
+    font-family: "Inter", "Rajdhani", sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    letter-spacing: 0.3px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #181a22, #13141b);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-family: "Rajdhani", sans-serif;
+    color: var(--primary-color) !important;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar svg {
+    fill: var(--primary-color);
+}
+
+.filter-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 0.9rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.filter-card:hover {
+    box-shadow: 0 0 16px var(--glow);
+    transform: translateY(-2px);
+}
+
+.filter-card .card-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-family: "Rajdhani", sans-serif;
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+
+.form-label {
+    color: white;
+    font-size: 0.9rem;
+}
+
+.form-select,
+.form-control {
+    background-color: #12141c;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 0.6rem;
+    transition: all 0.2s;
+}
+
+.form-select:focus,
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 6px var(--glow);
+    background-color: #14161e;
+}
+
+.form-control::placeholder {
+    color: white;
+}
+
+.table-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 0.9rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.table {
+    background-color: #151720;
+    color: var(--text-color);
+}
+
+.table thead th {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    border: none;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.2s ease;
+}
+
+.table tbody td {
+    color: #74787c;
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(99, 102, 241, 0.15) !important;
+    transform: none;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0c0d12;
+}
+
+@media (max-width: 768px) {
+    .filter-card .row {
+        flex-direction: column;
+    }
+
+    .filter-card:hover {
+        transform: none;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .table-card,
+    .filter-card {
+        box-shadow: none;
+    }
+
+    .container-fluid {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+        margin: 0 auto;
+        overflow-x: hidden;
+    }
+
+    .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+}
+
+html,
+body {
+    overflow-x: hidden !important;
+    max-width: 100%;
+}
+
+.form-control,
+.form-select {
+    color: #f5f7fa !important;
+    background-color: #12141c !important;
+}
+
+.form-control:focus {
+    color: #ffffff !important;
+}
+
+.form-control::placeholder {
+    color: #9ca3af !important;
+    opacity: 1;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px #12141c inset !important;
+    -webkit-text-fill-color: #f5f7fa !important;
+    caret-color: #f5f7fa !important;
+}
